@@ -17,7 +17,15 @@
 5. 有做防呆判斷讓使用者可以正確操作
 
 ### 網頁頁面展示
+網頁左邊側拉式選單
+***
 ![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/423e038c-5f88-4ff5-acbb-f75e8c2722ca)
+個人資訊(修改功能以及修改作品資訊)
+***
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/c80dc3a7-a77e-4feb-b48f-1db597afa7ec)
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/edbf5772-c605-4f3e-8cba-bd96bc9da777)
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/f231ee28-8c97-428a-8f5c-349349a178df)
+
 
 詳細功能頁面展示
 ***

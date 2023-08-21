@@ -28,8 +28,15 @@
 ![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/c80dc3a7-a77e-4feb-b48f-1db597afa7ec)
 ![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/edbf5772-c605-4f3e-8cba-bd96bc9da777)
 ![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/f231ee28-8c97-428a-8f5c-349349a178df)
-
-
-詳細功能頁面展示
 ***
+器材頁面(搜尋攝影設備/瀏覽設備/上架)  
+
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/5b280ea9-06d9-4c90-bd1f-51eacf22fcc7)
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/7adedc07-4cca-4b62-a4ff-064939767449)
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/a5f102e8-dbd9-4742-84fb-c76a04560919)
+![image](https://github.com/chunyuchen0309/photography-web/assets/134032677/49f3069e-c63c-47c6-927d-41592c0acfc7)
+
+
+
+
 
